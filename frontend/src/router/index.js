@@ -5,6 +5,7 @@ import DashboardLayout from "../layouts/DashboardLayout.vue";
 import DashboardView from "../views/DashboardView.vue";
 import CustomersView from "../views/CustomersView.vue";
 import LeadsView from "../views/LeadsView.vue";
+import PipelineView from "../views/PipelineView.vue";
 
 const routes = [
   {
@@ -33,6 +34,14 @@ const routes = [
         component: LeadsView,
         meta: {
           title: "Leads",
+        },
+      },
+      {
+        path: "pipeline",
+        name: "Pipeline",
+        component: PipelineView,
+        meta: {
+          title: "Sales Pipeline",
         },
       },
     ],
