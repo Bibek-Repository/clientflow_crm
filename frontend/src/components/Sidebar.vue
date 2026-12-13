@@ -28,6 +28,10 @@ import { RouterLink } from "vue-router";
       <RouterLink to="/pipeline" class="nav-link">
         <span>Sales Pipeline</span>
       </RouterLink>
+
+      <RouterLink to="/tasks" class="nav-link">
+        <span>Tasks</span>
+      </RouterLink>
     </nav>
 
     <div class="sidebar-footer">
